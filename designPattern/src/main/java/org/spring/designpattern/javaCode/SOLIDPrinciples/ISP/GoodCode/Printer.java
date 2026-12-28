@@ -1,8 +1,9 @@
 package org.spring.designpattern.javaCode.SOLIDPrinciples.ISP.GoodCode;
 
-import SOLIDPrinciples.ISP.BadCode.Documents;
+
+import org.spring.designpattern.javaCode.SOLIDPrinciples.ISP.BadCode.Document;
 
 public interface Printer {
-    void print(Documents doc);
+    void print(Document doc);
 
 }

@@ -1,6 +1,6 @@
 package org.spring.designpattern.javaCode.JavaInterviewQ;
 
-import SOLIDPrinciples.LSP.GoodCode.Main;
+
 
 import java.util.Arrays;
 

@@ -1,6 +1,6 @@
 package org.spring.designpattern.javaCode.SOLIDPrinciples.LSP.GoodCode;
 
-import java.lang.Readable;
+
 
 public class ReadableFile implements Readable {
 

@@ -1,7 +1,8 @@
 package org.spring.designpattern.javaCode.SOLIDPrinciples.ISP.GoodCode;
 
-import SOLIDPrinciples.ISP.BadCode.Documents;
+
+import org.spring.designpattern.javaCode.SOLIDPrinciples.ISP.BadCode.Document;
 
 public interface Scanner {
-    void scan(Documents doc);
+    void scan(Document doc);
 }
