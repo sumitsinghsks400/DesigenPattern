@@ -1,0 +1,7 @@
+package org.spring.designpattern.javaCode.SOLIDPrinciples.ISP.GoodCode;
+
+public class main {
+    public static void main(String[] args) {
+        System.out.println(new MultiPurposeMachine());
+    }
+}

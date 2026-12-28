@@ -1,0 +1,20 @@
+package org.spring.designpattern.javaCode.HLDesignPattern.DesignGymManagmentSystem;
+
+public class Trainer {
+
+    private int id;
+    private String name;
+
+    public Trainer(int id, String name) {
+        this.id = id;
+        this.name = name;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+}

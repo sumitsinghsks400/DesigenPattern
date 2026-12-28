@@ -1,0 +1,9 @@
+package org.spring.designpattern.javaCode.HLDesignPattern.Notification;
+
+public class SmsObserver implements Observer {
+
+    @Override
+    public void update(String message) {
+        System.out.println("SMS sent : " + message);
+    }
+}
